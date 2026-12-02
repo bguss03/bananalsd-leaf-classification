@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Dataset & Ultralytics caches
+dataset/
+*.cache
+
+# Model weights & training runs (exceed GitHub size limits or generated locally)
+models/*
+!models/.gitkeep
+runs/
+runs_pisang/
+*.pt
+
+# OS & IDE files
+.DS_Store
+.idea/
+.vscode/
